@@ -14,9 +14,10 @@
   <img src="https://img.shields.io/badge/RT--DETR-L-2E7D32?style=for-the-badge" alt="RT-DETR" />
 </p>
 
-<!-- After deploying on Streamlit Community Cloud, replace the next line with:
-<p align="center"><a href="https://YOUR-APP.streamlit.app"><img src="https://static.streamlit.io/badges/streamlit_badge_black_white.svg" alt="Open the live app" /></a></p> -->
-<p align="center"><b>Live demo:</b> coming soon on Streamlit Community Cloud. Until then, <a href="#-run-it-locally">run it locally</a> in two commands.</p>
+<p align="center">
+  <a href="https://pothole-detection-app-as79zpnjzewhnfhpjhhmq8.streamlit.app/"><img src="https://static.streamlit.io/badges/streamlit_badge_black_white.svg" height="36" alt="Open the live app on Streamlit" /></a>
+</p>
+<p align="center"><b>🔗 Live demo:</b> <a href="https://pothole-detection-app-as79zpnjzewhnfhpjhhmq8.streamlit.app/">pothole-detection-app.streamlit.app</a></p>
 
 <p align="center">
   <img src="outputs/06_working_app/check3_example_outputs.png" width="900" alt="What the app shows for its six example photos from the test split" />
@@ -148,6 +149,8 @@ pothole-detection-app/
 ```
 
 ## 🚀 Run it locally
+
+> **Just want to try it?** Open the **[live app](https://pothole-detection-app-as79zpnjzewhnfhpjhhmq8.streamlit.app/)**: no installation needed. On a phone you can take a road photo straight from the upload button.
 
 ```bash
 git clone https://github.com/mdibnalabid/pothole-detection-app.git
