@@ -1,0 +1,4 @@
+COCO size,as stored (boxes),at 640x640 input (boxes),as stored (%),at 640x640 input (%)
+small,394,231,22.7,13.3
+medium,664,729,38.2,41.9
+large,681,779,39.2,44.8

@@ -1,0 +1,2 @@
+Pipeline,Family,Epochs (run / planned),Training time,mAP@0.5,mAP@0.5:0.95,Precision,Recall,F1,Conf. threshold,Count MAE,Count RMSE,ms / image,Speed measured on,Parameters,Weights file (MB)
+RT-DETR-L,Transformer detector,50 / 50,35 min 58 s,0.213,0.135,0.244,0.436,0.313,0.46,3.38,5.88,48.8,Tesla T4,32.8 M,66.2

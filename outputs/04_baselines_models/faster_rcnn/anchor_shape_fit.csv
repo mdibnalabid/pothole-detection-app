@@ -1,0 +1,5 @@
+anchor shape (height / width),in torchvision default,used here,training potholes it fits best
+2.0,yes,no (removed),0.8%
+1.0,yes,yes,21.5%
+0.5,yes,yes,49.7%
+0.25,no (added),yes,28.0%

@@ -1,0 +1,79 @@
+{
+  "pipeline": "yolov8n",
+  "run": "imgsz_800",
+  "change": "input size 640 -> 800 px",
+  "cfg": {
+    "family": "ultralytics",
+    "model_file": "yolov8n.pt",
+    "imgsz": 800,
+    "epochs": 100,
+    "patience": 20,
+    "batch": 16,
+    "optimizer": "auto"
+  },
+  "nms_iou": 0.7,
+  "training": {
+    "epochs_text": "95 / 100 (early stop)",
+    "epochs_planned": 100,
+    "epochs_run": 95,
+    "best_epoch": 75,
+    "time_s": 1041.585643497,
+    "device": "Tesla T4",
+    "optimizer_used": "AdamW, lr 0.002",
+    "log": "outputs/05_optimization_evaluation/tuning/yolov8n/imgsz_800/ultralytics/results.csv"
+  },
+  "metrics": {
+    "images": 133,
+    "potholes": 330,
+    "predictions_saved": 6474,
+    "mAP50_95": 0.45987150692120915,
+    "mAP50": 0.7158067463673469,
+    "mAP75": 0.49549277589515356,
+    "AP_small": 0.2828405316265005,
+    "AP_medium": 0.41882069539113803,
+    "AP_large": 0.6149271942777912,
+    "conf_threshold": 0.489,
+    "precision": 0.803088803088803,
+    "recall": 0.6303030303030303,
+    "f1": 0.7062818336162988,
+    "tp": 208,
+    "fp": 51,
+    "fn": 122,
+    "count_MAE": 0.8646616541353384,
+    "count_RMSE": 1.7189785391461736,
+    "count_bias": -0.5338345864661654,
+    "count_exact_pct": 49.62406015037594,
+    "count_within1_pct": 82.70676691729322
+  },
+  "speed": {
+    "ms_per_image": 12.620450255644414,
+    "ms_median": 11.207838999780506,
+    "fps": 79.23647569964919,
+    "images_timed": 133,
+    "device": "Tesla T4",
+    "protocol": "batch size 1; images decoded into memory first; the time covers pre-processing, the model, post-processing (incl. NMS) and copying the results back; 10 untimed warm-up images; mean over all images of the split"
+  },
+  "model": {
+    "parameters": 3138003,
+    "weights_file": "weights/tuning/yolov8n/imgsz_800/best.pt",
+    "weights_mb": 6.522282
+  },
+  "quick_test": false,
+  "seed": 42,
+  "created": "2026-12-03T18:16:21",
+  "environment": {
+    "python": "3.13.16",
+    "runtime": "Colab",
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz, 2 cores",
+    "numpy": "2.4.6",
+    "opencv-python": "5.1.0.95",
+    "opencv-python-headless": "5.1.0.95",
+    "scikit-learn": "1.6.1",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "ultralytics": "8.4.216",
+    "albumentations": "2.0.8",
+    "pycocotools": "2.0.11",
+    "gpu": "Tesla T4"
+  }
+}

@@ -1,0 +1,3 @@
+device,photos timed,"model only, ms","whole app step, ms","whole app step, median ms",photos per second
+Tesla T4,67,77.01762298506765,96.2219165970143,85.83447000000888,10.39264270933291
+"CPU (Intel(R) Xeon(R) CPU @ 2.00GHz, 2 cores, 2 cores)",20,3075.9354979499903,3087.2652323999887,2801.1391399999184,0.3239112692700577

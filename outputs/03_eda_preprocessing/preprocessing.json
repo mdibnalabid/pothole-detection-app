@@ -1,0 +1,45 @@
+{
+  "created_by": "03_eda_preprocessing.ipynb",
+  "seed": 42,
+  "input_size": 640,
+  "resize": {
+    "method": "letterbox: keep aspect ratio, longest side = input_size, pad to a square",
+    "pad_value": 114
+  },
+  "normalisation": {
+    "yolov8_and_rtdetr": "pixels / 255 (done inside Ultralytics)",
+    "faster_rcnn": {
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "note": "ImageNet statistics, applied inside torchvision's model transform"
+    },
+    "our_train_mean": [
+      0.548,
+      0.5338,
+      0.5018
+    ],
+    "our_train_std": [
+      0.1727,
+      0.1629,
+      0.1586
+    ]
+  },
+  "faster_rcnn_resize": {
+    "min_size": 640,
+    "max_size": 640
+  },
+  "bbox_params": {
+    "format": "yolo",
+    "min_visibility": 0.4,
+    "clip": true
+  },
+  "augmentation_file": "augmentation_albumentations.json"
+}

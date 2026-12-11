@@ -1,0 +1,17 @@
+factor,group,potholes,recall
+size,small,24,0.583
+size,medium,61,0.738
+size,large,68,0.926
+shape,taller than wide,16,0.688
+shape,up to 2:1,61,0.852
+shape,wider than 2:1,76,0.776
+brightness,darkest third,54,0.796
+brightness,middle third,56,0.714
+brightness,brightest third,43,0.907
+sharpness,blurriest third,49,0.898
+sharpness,middle third,56,0.714
+sharpness,sharpest third,48,0.792
+crowding,1 pothole,31,0.935
+crowding,2-3,53,0.774
+crowding,4-6,56,0.804
+crowding,7 or more,13,0.538

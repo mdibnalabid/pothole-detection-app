@@ -1,0 +1,11 @@
+split_a,image_a,split_b,image_b,phash_distance,cross_split
+train,img-167_jpg.rf.a2c9b6a4a769135a8f5f7e671b636ac8.jpg,train,img-367_jpg.rf.299c5300a46524bfd3b2ae5e2a7398e8.jpg,12,False
+train,img-392_jpg.rf.a74441b6f7c2332e3e553548670a315b.jpg,train,img-641_jpg.rf.c5579ea692508c43b5c0cd56cb9bbca1.jpg,12,False
+train,img-494_jpg.rf.93aaae7aa17f7a5e7c247cba12a1b73e.jpg,train,img-548_jpg.rf.ba5c7c94f831b7c84f8e41d7d30530fc.jpg,12,False
+train,img-126_jpg.rf.eab9b684c8570533e5cd43517776eeec.jpg,train,img-13_jpg.rf.a4db51428d0461f9ed82e12eb6d87a03.jpg,14,False
+train,img-126_jpg.rf.eab9b684c8570533e5cd43517776eeec.jpg,train,img-197_jpg.rf.f9b2583df29a86d60bcfe3eea1dab4e9.jpg,14,False
+train,img-126_jpg.rf.eab9b684c8570533e5cd43517776eeec.jpg,train,img-242_jpg.rf.b18c9a478cd5489f76390ff90e9155dc.jpg,14,False
+train,img-126_jpg.rf.eab9b684c8570533e5cd43517776eeec.jpg,train,img-592_jpg.rf.6187cc73be9786a0826c78f03b69e072.jpg,14,False
+train,img-157_jpg.rf.764e348f9144fed2fd906c23ff15afe5.jpg,train,img-187_jpg.rf.a5d70ec1463db2d5d0c48ef494605977.jpg,14,False
+train,img-159_jpg.rf.9a2234e70393ae42ad518c7c34b031c5.jpg,train,img-183_jpg.rf.4358b5ae9b05895a41d00d84a0e17ec7.jpg,14,False
+train,img-15_jpg.rf.b937fa68f73a1ee37d832a279f432941.jpg,train,img-194_jpg.rf.fe81115eda78ee8dcefcbc08dcdc17ef.jpg,14,False

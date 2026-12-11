@@ -1,0 +1,5 @@
+split,images,potholes (boxes),images with 0 potholes,mean potholes per image,max potholes per image
+train,465,1256,0,2.7,19
+valid,133,330,0,2.48,16
+test,67,153,0,2.28,13
+total,665,1739,0,2.62,19

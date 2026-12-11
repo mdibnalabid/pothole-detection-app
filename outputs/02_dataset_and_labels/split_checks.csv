@@ -1,0 +1,7 @@
+check,passed,detail
+"train, valid and test folders all present",True,"train, valid, test"
+no images outside the split folders,True,0 outside
+each split holds at least 5% of the images,True,"train 69.9%, valid 20.0%, test 10.1%"
+each split contains potholes,True,"train 465 images, valid 133 images, test 67 images"
+no identical image file in two splits,True,0 found; extra copies were removed in Step 6
+no source photo in two splits (Roboflow file names),True,0 found

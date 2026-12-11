@@ -1,0 +1,7 @@
+grouped by,group,potholes,recall at threshold 0.716,found at any confidence
+size,small (< 32×32 px),85,0.153,0.282
+size,medium,119,0.101,0.378
+size,large (> 96×96 px),126,0.032,0.254
+shape (width / height),taller than wide (< 1),21,0.0,0.048
+shape (width / height),1 to 4,270,0.107,0.367
+shape (width / height),very wide (> 4),39,0.0,0.026

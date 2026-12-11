@@ -1,0 +1,6 @@
+- **Most accurate:** Faster R-CNN R50-FPN with mAP@0.5:0.95 = 0.514 (mAP@0.5 = 0.807, F1 = 0.769).
+- **Best counter:** Faster R-CNN R50-FPN, off by 0.69 potholes per image on average (RMSE 1.61; exact on 60% of images).
+- **Classical vs deep learning:** HOG + SVM reaches mAP@0.5 = 0.008 and count MAE 4.87; the best deep model (Faster R-CNN R50-FPN) reaches mAP@0.5 = 0.807, i.e. +0.799.
+- **Fastest deep model:** YOLOv8n at 10.6 ms per image (94 images/s on Tesla T4), 3.1 M parameters.
+- **Quickest to train:** YOLOv8n, 12 min 39 s (97 / 100 (early stop) epochs).
+- **Small potholes:** best AP on small potholes is YOLOv8n (0.294); HOG + Linear SVM 0.003, Faster R-CNN R50-FPN 0.283, RT-DETR-L 0.149.

@@ -1,0 +1,5 @@
+model,run,what changes,expected time (estimate)
+Faster R-CNN R50-FPN,size_800,input size 640 -> 800 px,done
+Faster R-CNN R50-FPN,lr_0.01,learning rate 0.005 -> 0.01,done
+YOLOv8n,imgsz_800,input size 640 -> 800 px,done
+YOLOv8n,strong_aug,stronger augmentation,13 min 55 s

@@ -1,0 +1,10 @@
+measure,split,mean,5th percentile,median,95th percentile,min
+brightness,train,130.9,92.1,133.8,157.2,68.2
+brightness,valid,131.7,95.0,136.7,157.1,72.8
+brightness,test,134.3,97.4,141.1,162.2,64.5
+contrast,train,41.3,18.7,41.6,64.4,12.7
+contrast,valid,41.6,17.0,42.0,63.2,11.2
+contrast,test,43.4,20.4,43.4,66.0,17.0
+sharpness,train,1026.6,133.7,822.1,2739.1,15.4
+sharpness,valid,1049.5,91.8,915.5,2711.4,26.3
+sharpness,test,1081.2,108.9,1081.0,2163.8,61.8

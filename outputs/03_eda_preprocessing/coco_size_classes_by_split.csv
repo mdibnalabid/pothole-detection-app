@@ -1,0 +1,4 @@
+COCO size at input (% of split),train,valid,test
+small,12.7,18.2,7.2
+medium,43.4,37.3,39.9
+large,43.9,44.5,52.9

@@ -1,0 +1,3 @@
+metric,Ultralytics validator,our shared evaluation,difference
+mAP@0.5,0.211,0.213,0.002
+mAP@0.5:0.95,0.133,0.135,0.002

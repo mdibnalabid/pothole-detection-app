@@ -1,0 +1,6 @@
+what is compared,test,statistic,p-value,conclusion (5% level)
+potholes per image,Kruskal-Wallis,1.48,0.4765,no significant difference
+COCO size class of boxes (at input size),chi-square,15.53,0.0037,the splits differ
+brightness,Kruskal-Wallis,2.85,0.2408,no significant difference
+contrast,Kruskal-Wallis,1.03,0.5984,no significant difference
+sharpness,Kruskal-Wallis,1.12,0.5717,no significant difference

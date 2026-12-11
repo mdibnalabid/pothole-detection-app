@@ -1,0 +1,10 @@
+input,file,expected,app result,passed
+"JPEG (example photo, re-saved)",original.jpg,count,"8 potholes, read as 450×300 px",True
+PNG with transparency,transparent.png,count,"8 potholes, read as 450×300 px",True
+grayscale JPEG,grayscale.jpg,count,"8 potholes, read as 450×300 px",True
+phone photo stored sideways + EXIF rotation,phone_sideways.jpg,"count, upright","8 potholes, read as 450×300 px",True
+4032 px wide,phone_4032px.jpg,count,"9 potholes, read as 4032×2688 px",True
+160 px wide,tiny_160px.jpg,count,"4 potholes, read as 160×107 px",True
+WebP,photo.webp,count,"8 potholes, read as 450×300 px",True
+GIF,photo.gif,count,"8 potholes, read as 450×300 px",True
+text file named .jpg,not_a_photo.jpg,clear error message,error message: not_a_photo.jpg could not be read as an image.,True

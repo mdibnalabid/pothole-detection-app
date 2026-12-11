@@ -1,0 +1,24 @@
+# CPU-only PyTorch from PyTorch's own index (Streamlit Cloud has no GPU; the CPU build is far smaller)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.11.0
+torchvision==0.26.0
+
+# Server build of OpenCV: needs no screen libraries, so no packages.txt is required
+opencv-python-headless==4.13.0.92
+
+# Everything Ultralytics 8.4.216 needs except the desktop OpenCV build. Ultralytics itself is installed by
+# streamlit_app.py (ensure_ultralytics) without its dependencies, so it cannot pull in opencv-python.
+numpy
+matplotlib
+pillow
+requests
+psutil
+polars
+ultralytics-thop==2.2.5
+ultralytics-platform==0.1.120
+pi-heif==1.4.0
+pip
+
+# The web app
+streamlit==1.68.0
+pandas

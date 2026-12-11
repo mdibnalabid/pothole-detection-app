@@ -1,0 +1,7 @@
+photo,true count,app count,error,highest confidence,model ms
+img-107,1,2,1,0.997,94.6
+img-105,2,1,-1,0.985,93.8
+img-196,3,3,0,0.998,82.4
+img-179,5,3,-2,0.998,60.0
+img-486,6,5,-1,0.984,51.6
+img-634,13,8,-5,0.999,49.8

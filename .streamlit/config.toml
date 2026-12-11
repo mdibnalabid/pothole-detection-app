@@ -1,0 +1,8 @@
+[server]
+maxUploadSize = 25        # MB per uploaded photo
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#c026d3"  # magenta, the colour of the pothole boxes

@@ -1,0 +1,3 @@
+model,kept run,what changed,NMS IoU,confidence threshold,val mAP@0.5:0.95,baseline val mAP@0.5:0.95,val F1,baseline val F1,val count MAE,baseline val count MAE,weights
+Faster R-CNN R50-FPN,lr_0.01,learning rate 0.005 -> 0.01,0.6,0.842,0.522,0.514,0.766,0.769,0.68,0.69,weights/tuning/faster_rcnn/lr_0.01/best.pth
+YOLOv8n,baseline,Milestone 4 recipe,0.4,0.564,0.482,0.487,0.74,0.729,0.84,0.89,weights/yolov8n/best.pt

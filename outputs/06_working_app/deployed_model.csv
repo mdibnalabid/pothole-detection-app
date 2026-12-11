@@ -1,0 +1,14 @@
+setting,value
+Model,Faster R-CNN R50-FPN (M4)
+Version,Milestone 4
+Family,Two-stage CNN detector
+Input size (px),640
+Confidence threshold (from validation),0.857
+NMS IoU (from validation),0.5
+Weights,/content/drive/MyDrive/CV_Project/weights/faster_rcnn/best.pth (165.7 MB)
+Test F1 (05b),0.811
+Test mAP@0.5 (05b),0.832
+Test mAP@0.5:0.95 (05b),0.528
+Test count MAE (05b),0.46
+Chosen by,Step 5 rule (validation)
+Saved,2026-12-04T15:55:08

@@ -1,0 +1,19 @@
+metric,value
+mAP@0.5,0.753
+mAP@0.5:0.95 (main COCO metric),0.487
+mAP@0.75,0.539
+AP small potholes (< 32×32 px),0.294
+AP medium potholes,0.431
+AP large potholes (> 96×96 px),0.659
+Confidence threshold (best F1),0.646
+Precision,0.833
+Recall,0.648
+F1,0.729
+Correct detections (TP),214
+False alarms (FP),43
+Missed potholes (FN),116
+Count MAE (potholes per image),0.895
+Count RMSE,1.825
+Count bias (mean predicted − true),-0.549
+Images counted exactly (%),54.1
+Images counted within ±1 (%),81.2

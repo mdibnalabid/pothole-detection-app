@@ -1,0 +1,14 @@
+file,MB
+README.md,0.002
+app.py,0.016
+detector.py,0.007
+examples/img-105.jpg,0.11
+examples/img-107.jpg,0.129
+examples/img-179.jpg,0.148
+examples/img-196.jpg,0.148
+examples/img-486.jpg,0.043
+examples/img-634.jpg,0.044
+model/best.pth,165.73
+model/config.json,0.002
+packages.txt,0.0
+requirements.txt,0.0

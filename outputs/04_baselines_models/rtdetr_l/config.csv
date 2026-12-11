@@ -1,0 +1,20 @@
+setting,value
+model,rtdetr-l.pt
+data,/tmp/pothole_m4/data/data.yaml
+epochs,50
+patience,15
+imgsz,640
+batch,8
+optimizer,AdamW
+seed,42
+deterministic,True
+workers,2
+device,0
+project,/tmp/pothole_m4/runs
+name,rtdetr_l
+exist_ok,True
+plots,True
+lr0,0.0001
+weight_decay,0.0001
+augmentation,"Ultralytics built-in (mosaic, flips, HSV colour, scale/translate)"
+best-epoch rule,highest validation mAP@0.5:0.95 (Ultralytics fitness)

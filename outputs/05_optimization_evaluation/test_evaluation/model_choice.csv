@@ -1,0 +1,6 @@
+model,val mAP@0.5:0.95,in the tie (within 0.01),ms / image (GPU),role
+Faster R-CNN R50-FPN (M4),0.514,yes,3089.3,CHOSEN
+YOLOv8n (M4),0.487,,155.8,runner-up
+RT-DETR-L,0.135,,2020.4,
+Faster R-CNN R50-FPN tuned,0.522,yes,3226.6,
+YOLOv8n tuned,0.482,,173.2,

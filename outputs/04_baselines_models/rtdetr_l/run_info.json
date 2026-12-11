@@ -1,0 +1,102 @@
+{
+  "pipeline": "rtdetr_l",
+  "name": "RT-DETR-L",
+  "family": "Transformer detector",
+  "quick_test": false,
+  "created": "2026-12-03T13:35:45",
+  "seed": 42,
+  "eval_split": "valid",
+  "train_images": 465,
+  "eval_images": 133,
+  "config": {
+    "model_file": "rtdetr-l.pt",
+    "data": "/tmp/pothole_m4/data/data.yaml",
+    "epochs": "50",
+    "patience": "15",
+    "imgsz": "640",
+    "batch": "8",
+    "optimizer": "AdamW",
+    "seed": "42",
+    "deterministic": "True",
+    "workers": "2",
+    "device": "0",
+    "project": "/tmp/pothole_m4/runs",
+    "name": "rtdetr_l",
+    "exist_ok": "True",
+    "plots": "True",
+    "lr0": "0.0001",
+    "weight_decay": "0.0001",
+    "nms_iou": null,
+    "ultralytics": "8.4.216"
+  },
+  "training": {
+    "epochs_text": "50 / 50",
+    "epochs_planned": 50,
+    "epochs_run": 50,
+    "best_epoch": 50,
+    "time_s": 2157.617716032,
+    "device": "Tesla T4",
+    "optimizer_used": "AdamW, lr 0.0001"
+  },
+  "model": {
+    "parameters": 32808131,
+    "weights_file": "/content/drive/MyDrive/CV_Project/weights/rtdetr_l/best.pt",
+    "weights_mb": 66.218749,
+    "weights_precision": "FP16 (Ultralytics checkpoint)"
+  },
+  "speed": {
+    "ms_per_image": 48.84415892480265,
+    "ms_median": 48.41912700021567,
+    "fps": 20.473277092139845,
+    "images_timed": 133,
+    "device": "Tesla T4",
+    "protocol": "batch size 1; images decoded into memory first; the time covers pre-processing, the model, post-processing (incl. NMS) and copying the results back; 10 untimed warm-up images; mean over all images of the split"
+  },
+  "metrics": {
+    "images": 133,
+    "potholes": 330,
+    "predictions_saved": 13300,
+    "mAP50_95": 0.1353228861776826,
+    "mAP50": 0.21280418124405534,
+    "mAP75": 0.15379636325386273,
+    "AP_small": 0.14916599369817332,
+    "AP_medium": 0.14356380198354388,
+    "AP_large": 0.1570814853581579,
+    "conf_threshold": 0.46,
+    "precision": 0.24448217317487267,
+    "recall": 0.43636363636363634,
+    "f1": 0.3133841131664853,
+    "tp": 144,
+    "fp": 445,
+    "fn": 186,
+    "count_MAE": 3.3759398496240602,
+    "count_RMSE": 5.875269950604925,
+    "count_bias": 1.9473684210526316,
+    "count_exact_pct": 9.774436090225564,
+    "count_within1_pct": 50.37593984962406
+  },
+  "ultralytics_val": {
+    "mAP50": 0.21103951720223227,
+    "mAP50_95": 0.133071089218757
+  },
+  "files": {
+    "predictions": "/content/drive/MyDrive/CV_Project/outputs/04_baselines_models/rtdetr_l/val_predictions.json",
+    "ultralytics_logs": "/content/drive/MyDrive/CV_Project/outputs/04_baselines_models/rtdetr_l/ultralytics"
+  },
+  "notebook_runtime_s": 2832.710368156433,
+  "environment": {
+    "python": "3.13.16",
+    "runtime": "Colab",
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz, 2 cores",
+    "numpy": "2.4.6",
+    "opencv-python": "5.1.0.95",
+    "opencv-python-headless": "5.1.0.95",
+    "scikit-learn": "1.6.1",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "ultralytics": "8.4.216",
+    "albumentations": "2.0.8",
+    "pycocotools": "2.0.11",
+    "gpu": "Tesla T4"
+  }
+}

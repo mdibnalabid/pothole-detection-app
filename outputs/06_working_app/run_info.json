@@ -1,0 +1,62 @@
+{
+  "milestone": "06_working_app",
+  "model": "Faster R-CNN R50-FPN (M4)",
+  "version": "Milestone 4",
+  "app_dir": "/content/drive/MyDrive/CV_Project/app/pothole-detector",
+  "space_url": null,
+  "app_url": null,
+  "space_check": {},
+  "check1": {
+    "photos": 67,
+    "same_count": 67,
+    "max_box_px": 703.29,
+    "max_conf": 0.12577099999999997,
+    "max_metric_diff": 0.007832484110749993,
+    "same_box_numbers": false
+  },
+  "check2": [
+    {
+      "device": "Tesla T4",
+      "photos timed": 67,
+      "model only, ms": 48.232371805971155,
+      "whole app step, ms": 55.98067577612038,
+      "whole app step, median ms": 53.50908600001958,
+      "photos per second": 17.863307045438866
+    },
+    {
+      "device": "CPU (Intel(R) Xeon(R) CPU @ 2.00GHz, 2 cores, 2 cores)",
+      "photos timed": 20,
+      "model only, ms": 2565.9675271000024,
+      "whole app step, ms": 2576.2887734999936,
+      "whole app step, median ms": 2424.74254199999,
+      "photos per second": 0.38815524497335724
+    }
+  ],
+  "check3_passed": 9,
+  "check3_total": 9,
+  "standalone": {
+    "started": true,
+    "photo": "img-634.jpg",
+    "standalone count": 8,
+    "notebook count": 8,
+    "passed": true
+  },
+  "gradio": "6.33.0",
+  "environment": {
+    "python": "3.13.16",
+    "runtime": "Colab",
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz, 2 cores",
+    "numpy": "2.4.6",
+    "opencv-python": "5.1.0.95",
+    "opencv-python-headless": "5.1.0.95",
+    "scikit-learn": "1.6.1",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "ultralytics": "8.4.216",
+    "albumentations": "2.0.8",
+    "pycocotools": "2.0.11",
+    "gpu": "Tesla T4"
+  },
+  "quick_test": false,
+  "created": "2026-12-08T01:19:13"
+}

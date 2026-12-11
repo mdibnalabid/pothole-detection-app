@@ -1,0 +1,18 @@
+setting,value
+model,yolov8n.pt
+data,/tmp/pothole_m4/data/data.yaml
+epochs,100
+patience,20
+imgsz,640
+batch,16
+optimizer,auto
+seed,42
+deterministic,True
+workers,2
+device,0
+project,/tmp/pothole_m4/runs
+name,yolov8n
+exist_ok,True
+plots,True
+augmentation,"Ultralytics built-in (mosaic, flips, HSV colour, scale/translate)"
+best-epoch rule,highest validation mAP@0.5:0.95 (Ultralytics fitness)

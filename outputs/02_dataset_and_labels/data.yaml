@@ -1,0 +1,11 @@
+# Clean YOLO dataset written by 02_dataset_and_labels.ipynb
+# Source : https://universe.roboflow.com/brad-dwyer/pothole-voxrl/dataset/1
+# Licence: ODbL v1.0
+# Split  : original split kept
+path: /content/drive/MyDrive/CV_Project/pothole_yolo_clean
+train: train/images
+val: valid/images
+test: test/images
+nc: 1
+names:
+  0: pothole

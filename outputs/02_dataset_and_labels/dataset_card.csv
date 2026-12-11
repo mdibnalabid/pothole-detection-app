@@ -1,0 +1,18 @@
+item,value
+Dataset,"Roboflow public Pothole dataset (brad-dwyer/pothole-voxrl, version 1)"
+Source URL,https://universe.roboflow.com/brad-dwyer/pothole-voxrl/dataset/1
+Licence,ODbL v1.0
+Task,object detection (bounding boxes) + pothole count per image
+Original label format,YOLO txt
+Label format after cleaning,"YOLO txt: class cx cy w h, normalised to 0-1, one file per image"
+Number of classes,1
+Class names,pothole
+Image files found,665
+Images after cleaning,665
+Images per split,"train 465, valid 133, test 67"
+Bounding boxes (potholes),1739
+Images with 0 potholes,0
+Image width (px),300 to 720 (median 534)
+Image height (px),251 to 720 (median 300)
+Distinct image sizes,117
+Split used,original split kept

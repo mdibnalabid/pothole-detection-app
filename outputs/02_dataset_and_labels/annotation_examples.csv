@@ -1,0 +1,17 @@
+type,split,image,potholes
+easy,train,img-296_jpg.rf.3e33f2944f9d71c053850d09577d220d.jpg,1
+easy,test,img-536_jpg.rf.a0b5c2d9388b4cb55785d5fa9e198a5c.jpg,1
+easy,train,img-348_jpg.rf.7f69a937375f8585653476522d546025.jpg,1
+easy,valid,img-586_jpg.rf.c599e62337598393ee94ecae83a5328a.jpg,1
+crowded,train,img-595_jpg.rf.f7d0b11ae9ac53ec52b154e001c576e1.jpg,19
+crowded,train,img-471_jpg.rf.fbadb2fbf6289251aa19248169f4b835.jpg,18
+crowded,train,img-510_jpg.rf.123e51756929d8babd5c1cd39b0edcad.jpg,17
+crowded,train,img-552_jpg.rf.ec9f1bee01c43e917639e624ebacc332.jpg,17
+small,valid,img-184_jpg.rf.3cf4a6d99f9effd3cb75302d2bfe406e.jpg,11
+small,train,img-444_jpg.rf.d2c0751cc106650d2aac5fa76a15d521.jpg,8
+small,train,img-560_jpg.rf.6d7310e15cca82d248f956890f2d5185.jpg,4
+small,test,img-634_jpg.rf.42d6e4ebdda859ab935130b75ae5808f.jpg,13
+random,train,img-374_jpg.rf.9ec3835feb04e376c4bc09ab1c1dde32.jpg,3
+random,train,img-380_jpg.rf.0211b9d66b12bdee8d05b9ba890573dc.jpg,1
+random,train,img-623_jpg.rf.53d9491f77118c981d2204bc45323cf8.jpg,1
+random,train,img-298_jpg.rf.cf838b3dd4c5b5cc89710916246f3a87.jpg,2

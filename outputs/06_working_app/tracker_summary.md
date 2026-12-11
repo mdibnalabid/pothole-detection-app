@@ -1,0 +1,5 @@
+- Built a working web app (Gradio) with the model chosen in Milestone 5, Faster R-CNN R50-FPN (M4): one photo or up to 50 → numbered boxes, pothole count, detection table and CSV report; confidence 0.857 and NMS IoU 0.5 preset from validation.
+- Check 1: compared with the 05b test evaluation: same count on 67/67 test photos, largest metric difference 0.0078 (see check1 tables).
+- Check 2: response time (read + detect + draw) 56 ms per photo on Tesla T4, 2576 ms on CPU.
+- Check 3: 9/9 input types handled (PNG, grayscale, EXIF-rotated phone photo, 4032 px, 160 px, WebP, GIF, non-image → clear error); example outputs saved.
+- Packaged as a Hugging Face Space (folder + zip in CV_Project/app), tested as a stand-alone program; demo link from Gradio (Step 9).

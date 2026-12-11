@@ -1,0 +1,5 @@
+Pipeline,mAP@0.75,AP small,AP medium,AP large,TP,FP,FN,Count bias,Counted exactly (%),Within ±1 (%),Median ms / image,Best epoch,re-scored = notebook
+HOG + Linear SVM,0.001,0.003,0.002,0.011,29,687,301,2.9,11.3,33.1,433.7,,yes
+Faster R-CNN R50-FPN,0.586,0.283,0.5,0.671,240,54,90,-0.27,60.2,88.7,61.2,20.0,yes
+YOLOv8n,0.539,0.294,0.431,0.659,214,43,116,-0.55,54.1,81.2,9.6,77.0,yes
+RT-DETR-L,0.154,0.149,0.144,0.157,144,445,186,1.95,9.8,50.4,48.4,50.0,yes

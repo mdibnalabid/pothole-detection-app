@@ -1,0 +1,122 @@
+{
+  "faster_rcnn": {
+    "pipeline": "faster_rcnn",
+    "name": "Faster R-CNN R50-FPN",
+    "run": "lr_0.01",
+    "change": "learning rate 0.005 -> 0.01",
+    "cfg": {
+      "family": "torchvision",
+      "size": 640,
+      "epochs": 20,
+      "batch": 4,
+      "lr": 0.01,
+      "momentum": 0.9,
+      "weight_decay": 0.0001,
+      "warmup_iters": 100,
+      "min_lr_factor": 0.01,
+      "anchor_sizes": [
+        32,
+        64,
+        128,
+        256,
+        512
+      ],
+      "anchor_ratios": [
+        0.5,
+        1.0,
+        0.25
+      ],
+      "trainable_backbone_layers": 3
+    },
+    "weights": "weights/tuning/faster_rcnn/lr_0.01/best.pth",
+    "nms_iou": 0.6,
+    "conf_threshold": 0.842,
+    "val_metrics": {
+      "images": 133,
+      "potholes": 330,
+      "predictions_saved": 7350,
+      "mAP50_95": 0.5224951176835025,
+      "mAP50": 0.8079690988890111,
+      "mAP75": 0.577985247131756,
+      "AP_small": 0.2841512699678705,
+      "AP_medium": 0.5029838920323236,
+      "AP_large": 0.6845167978281216,
+      "conf_threshold": 0.842,
+      "precision": 0.8080808080808081,
+      "recall": 0.7272727272727273,
+      "f1": 0.7655502392344498,
+      "tp": 240,
+      "fp": 57,
+      "fn": 90,
+      "count_MAE": 0.6842105263157895,
+      "count_RMSE": 1.5965187692135434,
+      "count_bias": -0.24812030075187969,
+      "count_exact_pct": 60.902255639097746,
+      "count_within1_pct": 86.46616541353383
+    },
+    "training": {
+      "epochs_text": "20 / 20",
+      "epochs_planned": 20,
+      "epochs_run": 20,
+      "best_epoch": 17,
+      "time_s": 889.4669546299999,
+      "device": "Tesla T4",
+      "optimizer_used": "SGD, lr 0.01",
+      "log": "outputs/05_optimization_evaluation/tuning/faster_rcnn/lr_0.01/training_history.csv"
+    },
+    "log": "outputs/05_optimization_evaluation/tuning/faster_rcnn/lr_0.01/training_history.csv",
+    "parameters": 41299161
+  },
+  "yolov8n": {
+    "pipeline": "yolov8n",
+    "name": "YOLOv8n",
+    "run": "baseline",
+    "change": "Milestone 4 recipe",
+    "cfg": {
+      "family": "ultralytics",
+      "model_file": "yolov8n.pt",
+      "imgsz": 640,
+      "epochs": 100,
+      "patience": 20,
+      "batch": 16,
+      "optimizer": "auto"
+    },
+    "weights": "weights/yolov8n/best.pt",
+    "nms_iou": 0.4,
+    "conf_threshold": 0.564,
+    "val_metrics": {
+      "images": 133,
+      "potholes": 330,
+      "predictions_saved": 4583,
+      "mAP50_95": 0.4824724659084117,
+      "mAP50": 0.7576622348812482,
+      "mAP75": 0.5287406299245518,
+      "AP_small": 0.2940644343176136,
+      "AP_medium": 0.42627514841448405,
+      "AP_large": 0.645105856460885,
+      "conf_threshold": 0.564,
+      "precision": 0.7876712328767124,
+      "recall": 0.696969696969697,
+      "f1": 0.7395498392282959,
+      "tp": 230,
+      "fp": 62,
+      "fn": 100,
+      "count_MAE": 0.8421052631578947,
+      "count_RMSE": 1.6543403837370223,
+      "count_bias": -0.2857142857142857,
+      "count_exact_pct": 51.127819548872175,
+      "count_within1_pct": 84.21052631578947
+    },
+    "training": {
+      "epochs_text": "97 / 100 (early stop)",
+      "epochs_planned": 100,
+      "epochs_run": 97,
+      "best_epoch": 77,
+      "time_s": 758.8998622449999,
+      "device": "Tesla T4",
+      "optimizer_used": "AdamW, lr 0.002"
+    },
+    "log": "outputs/04_baselines_models/yolov8n/ultralytics/results.csv",
+    "parameters": 3138003
+  }
+}

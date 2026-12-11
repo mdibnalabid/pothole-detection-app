@@ -1,0 +1,16 @@
+setting,value
+model,"fasterrcnn_resnet50_fpn (torchvision), COCO_V1 weights, new 2-class box predictor"
+input,"longer side resized to 640 px (min_size = 640, max_size = 640); ImageNet mean/std"
+anchors,"sizes (32, 64, 128, 256, 512), height/width ratios (0.5, 1.0, 0.25)"
+trainable backbone layers,3
+augmentation,Albumentations pipeline from Milestone 3 (augmentation_albumentations.json)
+optimizer,"SGD, lr 0.005, momentum 0.9, weight decay 0.0001"
+learning-rate schedule,"linear warm-up over 100 iterations, cosine decay to 0.01 x lr"
+epochs,20
+batch size,4
+iterations,2340
+mixed precision (AMP),True
+best-epoch rule,highest validation mAP@0.5:0.95
+prediction,"confidence >= 0.001, NMS IoU 0.5, at most 100 boxes per image"
+seed,42
+device,Tesla T4

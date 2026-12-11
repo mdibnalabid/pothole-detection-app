@@ -1,0 +1,144 @@
+{
+  "pipeline": "hog_svm",
+  "name": "HOG + Linear SVM",
+  "family": "Classical (no deep learning)",
+  "quick_test": false,
+  "created": "2026-12-03T10:11:10",
+  "seed": 42,
+  "eval_split": "valid",
+  "train_images": 465,
+  "eval_images": 133,
+  "config": {
+    "window": [
+      64,
+      32
+    ],
+    "cell": [
+      8,
+      8
+    ],
+    "block": [
+      16,
+      16
+    ],
+    "block_stride": [
+      8,
+      8
+    ],
+    "bins": 9,
+    "detect_long_side": 960,
+    "pyramid_scale": 1.05,
+    "win_stride": [
+      8,
+      8
+    ],
+    "hit_threshold": -1.0,
+    "pre_nms_top": 2000,
+    "nms_iou": 0.3,
+    "max_det": 100,
+    "confidence": "1 / (1 + exp(-svm_score))",
+    "grey_input": true,
+    "hard_negatives_used": false,
+    "neg_per_image": 10,
+    "background_max_overlap": 0.3,
+    "hard_neg_per_image": 20,
+    "svm_C": 0.01,
+    "positives_mirrored": true,
+    "check_share": 0.2,
+    "check_set": [
+      {
+        "round": "1: random negatives",
+        "negatives": 3713,
+        "check AUC": 0.852,
+        "check mAP@0.5": 0.008,
+        "check mAP@0.5:0.95": 0.002,
+        "check F1": 0.037
+      },
+      {
+        "round": "2: + hard negatives",
+        "negatives": 11147,
+        "check AUC": 0.595,
+        "check mAP@0.5": 0.001,
+        "check mAP@0.5:0.95": 0.0,
+        "check F1": 0.016
+      }
+    ],
+    "haystack": {
+      "threshold": 0.03535069548920575,
+      "windows_per_image": 102314.89247311828,
+      "background_windows_passing": 3019.2688172043013,
+      "pothole_windows_passing": 1129.247311827957
+    }
+  },
+  "training": {
+    "epochs_text": "2 SVM rounds (no epochs)",
+    "epochs_planned": null,
+    "epochs_run": null,
+    "best_epoch": null,
+    "time_s": 249.71260449499994,
+    "device": "CPU (Intel(R) Xeon(R) CPU @ 2.20GHz, 2 cores)",
+    "time_parts_s": {
+      "crops and HOG": 5.732731901999955,
+      "SVM round 1": 0.835668700000042,
+      "check-set detection, round 1": 56.43470468499993,
+      "hard-negative mining (fit images)": 143.87330684200003,
+      "SVM round 2": 2.253964058999941,
+      "check-set detection, round 2": 39.62518710699999,
+      "final model (all training images)": 0.9570412000000488
+    }
+  },
+  "model": {
+    "parameters": 757,
+    "weights_file": "/content/drive/MyDrive/CV_Project/weights/hog_svm/hog_svm.joblib",
+    "weights_mb": 0.007077
+  },
+  "speed": {
+    "ms_per_image": 419.5088079999793,
+    "ms_median": 433.72125499990943,
+    "fps": 2.383740176439989,
+    "images_timed": 133,
+    "device": "CPU, 1 thread",
+    "protocol": "batch size 1; images decoded into memory first; the time covers pre-processing, the model, post-processing (incl. NMS) and copying the results back; 10 untimed warm-up images; mean over all images of the split"
+  },
+  "metrics": {
+    "images": 133,
+    "potholes": 330,
+    "predictions_saved": 13300,
+    "mAP50_95": 0.001929392808110549,
+    "mAP50": 0.008038068354928117,
+    "mAP75": 0.0008196115226424779,
+    "AP_small": 0.0033099003411345036,
+    "AP_medium": 0.002202189789043161,
+    "AP_large": 0.010591509328391206,
+    "conf_threshold": 0.716,
+    "precision": 0.040502793296089384,
+    "recall": 0.08787878787878788,
+    "f1": 0.055449330783938815,
+    "tp": 29,
+    "fp": 687,
+    "fn": 301,
+    "count_MAE": 4.87218045112782,
+    "count_RMSE": 8.41588187115129,
+    "count_bias": 2.9022556390977443,
+    "count_exact_pct": 11.278195488721805,
+    "count_within1_pct": 33.08270676691729
+  },
+  "files": {
+    "predictions": "/content/drive/MyDrive/CV_Project/outputs/04_baselines_models/hog_svm/val_predictions.json"
+  },
+  "notebook_runtime_s": 495.11390233039856,
+  "environment": {
+    "python": "3.13.18",
+    "runtime": "Colab",
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.20GHz, 2 cores",
+    "numpy": "2.4.6",
+    "opencv-python": "5.1.0.95",
+    "opencv-python-headless": "5.1.0.95",
+    "scikit-learn": "1.6.1",
+    "torch": "2.14.1+cpu",
+    "torchvision": "0.29.1+cpu",
+    "albumentations": "2.0.8",
+    "pycocotools": "2.0.11",
+    "gpu": "none"
+  }
+}

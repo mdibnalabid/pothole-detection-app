@@ -1,0 +1,100 @@
+{
+  "pipeline": "yolov8n",
+  "name": "YOLOv8n",
+  "family": "One-stage CNN detector",
+  "quick_test": false,
+  "created": "2026-12-03T11:37:24",
+  "seed": 42,
+  "eval_split": "valid",
+  "train_images": 465,
+  "eval_images": 133,
+  "config": {
+    "model_file": "yolov8n.pt",
+    "data": "/tmp/pothole_m4/data/data.yaml",
+    "epochs": "100",
+    "patience": "20",
+    "imgsz": "640",
+    "batch": "16",
+    "optimizer": "auto",
+    "seed": "42",
+    "deterministic": "True",
+    "workers": "2",
+    "device": "0",
+    "project": "/tmp/pothole_m4/runs",
+    "name": "yolov8n",
+    "exist_ok": "True",
+    "plots": "True",
+    "nms_iou": 0.7,
+    "ultralytics": "8.4.216"
+  },
+  "training": {
+    "epochs_text": "97 / 100 (early stop)",
+    "epochs_planned": 100,
+    "epochs_run": 97,
+    "best_epoch": 77,
+    "time_s": 758.8998622449999,
+    "device": "Tesla T4",
+    "optimizer_used": "AdamW, lr 0.002"
+  },
+  "model": {
+    "parameters": 3138003,
+    "weights_file": "/content/drive/MyDrive/CV_Project/weights/yolov8n/best.pt",
+    "weights_mb": 6.499242,
+    "weights_precision": "FP16 (Ultralytics checkpoint)"
+  },
+  "speed": {
+    "ms_per_image": 10.588839834581517,
+    "ms_median": 9.58918299988909,
+    "fps": 94.43905240063735,
+    "images_timed": 133,
+    "device": "Tesla T4",
+    "protocol": "batch size 1; images decoded into memory first; the time covers pre-processing, the model, post-processing (incl. NMS) and copying the results back; 10 untimed warm-up images; mean over all images of the split"
+  },
+  "metrics": {
+    "images": 133,
+    "potholes": 330,
+    "predictions_saved": 8949,
+    "mAP50_95": 0.48701196876072833,
+    "mAP50": 0.753147900912546,
+    "mAP75": 0.5388142645638597,
+    "AP_small": 0.29400126238379215,
+    "AP_medium": 0.4307780091842788,
+    "AP_large": 0.6587142168152956,
+    "conf_threshold": 0.646,
+    "precision": 0.8326848249027238,
+    "recall": 0.6484848484848484,
+    "f1": 0.7291311754684838,
+    "tp": 214,
+    "fp": 43,
+    "fn": 116,
+    "count_MAE": 0.8947368421052632,
+    "count_RMSE": 1.8250553601655959,
+    "count_bias": -0.5488721804511278,
+    "count_exact_pct": 54.13533834586466,
+    "count_within1_pct": 81.203007518797
+  },
+  "ultralytics_val": {
+    "mAP50": 0.7701331472081829,
+    "mAP50_95": 0.4904148990636152
+  },
+  "files": {
+    "predictions": "/content/drive/MyDrive/CV_Project/outputs/04_baselines_models/yolov8n/val_predictions.json",
+    "ultralytics_logs": "/content/drive/MyDrive/CV_Project/outputs/04_baselines_models/yolov8n/ultralytics"
+  },
+  "notebook_runtime_s": 1032.0972881317139,
+  "environment": {
+    "python": "3.13.16",
+    "runtime": "Colab",
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz, 2 cores",
+    "numpy": "2.4.6",
+    "opencv-python": "5.1.0.95",
+    "opencv-python-headless": "5.1.0.95",
+    "scikit-learn": "1.6.1",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "ultralytics": "8.4.216",
+    "albumentations": "2.0.8",
+    "pycocotools": "2.0.11",
+    "gpu": "Tesla T4"
+  }
+}

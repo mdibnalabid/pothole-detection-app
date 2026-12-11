@@ -1,0 +1,5 @@
+examples,fit images,check images
+pothole windows (positives),990,248
+  + mirror images (training only),990,0
+potholes left out (too small),13,5
+random background windows (negatives),3713,930

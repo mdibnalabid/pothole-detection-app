@@ -1,0 +1,4 @@
+channel,our train mean,ImageNet mean,our train std,ImageNet std
+red,0.548,0.485,0.173,0.229
+green,0.534,0.456,0.163,0.224
+blue,0.502,0.406,0.159,0.225

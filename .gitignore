@@ -1,0 +1,26 @@
+# Python and notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets: never commit these
+.streamlit/secrets.toml
+.env
+
+# Project data that stays in Google Drive (too big or re-creatable)
+pothole_dataset/
+pothole_yolo_clean/
+weights/
+weights_*/
+runs/
+*.zip
+*.part
+
+# Deployed weights (158 MB, over GitHub's 100 MB limit): attach to a GitHub release, set WEIGHTS_URL
+model/best.pth
+
+# Quick-test results (not real)
+*_QUICKTEST/
+*_QUICKTEST.json

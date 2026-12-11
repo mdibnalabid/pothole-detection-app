@@ -1,0 +1,8 @@
+check,result,passed
+flip mirrors every box exactly,largest error 5.4e-07,True
+light/colour/blur/weather transforms never move a box,largest change 5.1e-07,True
+full pipeline runs without errors,"0 errors in 1,395 augmented images",True
+every box stays inside the image with a positive size,0 invalid boxes,True
+potholes kept after crops and shifts,"97.8% (3,684 of 3,768)",True
+images left with no pothole,"0 of 1,395",True
+pothole count changed by augmentation,4.1% of images (largest drop 7),True
